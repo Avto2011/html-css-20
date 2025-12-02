@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #000;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.navbar .logo {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+}
+
+.navbar .icon {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.contact-title{
+             animation: fadeInAnimation 1.3s ease-out forwards;
+
+}
+@keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.contact-wrapper {
+    padding: 60px 50px;
+}
+
+.contact-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+           
+
+}
+
+
+.contact-title p {
+    margin-top: 5px;
+    margin-bottom: 40px;
+                 animation: fadeInAnimation 1.3s ease-out forwards;
+
+}
+@keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.4fr;
+    gap: 40px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    margin-top: 15px;
+    display: block;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #000;
+    margin-bottom: 10px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-form textarea {
+    height: 90px;
+}
+
+.submit-btn {
+    margin-top: 20px;
+    background: #000;
+    color: #fff;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-right p {
+    font-size: 14px;
+    line-height: 1.6;
+                 animation: fadeInAnimation 1.3s ease-out forwards;
+
+}
+
+@keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.imghero img {
+    width: 100%;
+    margin-top: 60px;
+}
+
+
+
+
+.footer {
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    background: #f2f2f2;
+    margin-top: 50px;
+}
+
+.footer-left h2 {
+    margin-bottom: 20px;
+}
+
+.footer-left .contact p {
+    margin: 5px 0;
+}
+
+.footer-right p {
+    margin-bottom: 10px;
+}
+
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
